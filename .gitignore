@@ -1,0 +1,19 @@
+# Data never goes into Git (raw files contain names and phone numbers)
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+*.csv
+*.zip
+*.parquet
+*.duckdb
+*.duckdb.wal
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# Logs and OS
+logs/
+.DS_Store
