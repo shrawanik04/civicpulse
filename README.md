@@ -43,8 +43,8 @@ once, `dashboard/` Streamlit app, `tests/`, `docs/decision-log.md`.
 
 | Role | Name |
 |------|------|
-| Loader | |
-| Checks | |
-| Warehouse | |
-| Measures | |
-| Dashboard and report | |
+| Loader |Shrawani Kulkarni |
+| Checks |Shrawani Kulkarni |
+| Warehouse |Shrawani Kulkarni |
+| Measures |Shrawani Kulkarni |
+| Dashboard and report |Shrawani Kulkarni |
