@@ -17,3 +17,6 @@ __pycache__/
 # Logs and OS
 logs/
 .DS_Store
+venv/
+venv311/
+.venv/
